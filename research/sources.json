@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "活けす楽膳 まるく｜札幌すすきの 海鮮居酒屋",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "17:30-24:00",
+      "火曜日の営業時間": "17:30-24:00",
+      "水曜日の営業時間": "17:30-24:00",
+      "木曜日の営業時間": "17:30-24:00",
+      "金曜日の営業時間": "17:30-24:00",
+      "土曜日の営業時間": "17:30-24:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=16729934561478810546"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=16729934561478810546",
+    "https://www.instagram.com/ikesurakuzenmaruku/"
+  ],
+  "photoSource": {
+    "folder": "14aMZnB8AOw8P1sAoYbeqm1AXq36QngQz",
+    "hero": {
+      "driveId": "10NG3eKC2lIGTNKquIG88bQCkKrcjT8KA",
+      "title": "LINE_ALBUM_活けす楽膳 まるく_260616_8.jpg",
+      "width": 1400,
+      "height": 1050
+    },
+    "detail": {
+      "driveId": "1Ln7eJw73R-nE5aqM0RJLRCj4ZfFaPj5s",
+      "title": "LINE_ALBUM_活けす楽膳 まるく_260616_41.jpg",
+      "width": 1138,
+      "height": 1400
+    }
+  },
+  "omissions": [
+    "本文固有事実は親取得Google Business情報で照合。Instagram直接本文未取得。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
